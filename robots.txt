@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://restorationpeabody.com/sitemap.xml
